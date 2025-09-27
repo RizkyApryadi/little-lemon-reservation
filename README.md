@@ -1,70 +1,45 @@
-# Getting Started with Create React App
+# Little Lemon Restaurant - Capstone Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Proyek ini adalah Capstone Project dari kursus **Meta Front-End Developer** di Coursera.  
+Aplikasi dibuat menggunakan **React.js** dan menampilkan fitur **reservation form** untuk restoran Little Lemon.
 
-## Available Scripts
+## 1. Deskripsi Proyek
 
-In the project directory, you can run:
+Aplikasi web ini memiliki **3 halaman utama**:
 
-### `npm start`
+1. **Homepage**: Menampilkan judul restoran, lokasi, deskripsi singkat, dan tombol **"Reserve a Table"** yang mengarah ke halaman form pemesanan. Bagian **Order for Delivery** menampilkan beberapa menu makanan dengan nama, deskripsi singkat, dan harga.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+2. **Reservation Form**: Formulir untuk memesan meja dengan input nama, email, tanggal, waktu, dan jumlah tamu. Tombol **"Confirm"** mengarah ke halaman konfirmasi sukses. Validasi form sudah diterapkan.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+3. **Confirmation Page**: Menampilkan pesan sukses setelah pemesanan dikonfirmasi.
 
-### `npm test`
+Aplikasi dibuat dengan memperhatikan **UX/UI**, menggunakan **tag aksesibilitas**, dan **responsive design** agar bisa tampil baik di berbagai ukuran layar.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 2. Teknologi yang Digunakan
 
-### `npm run build`
+- **React.js** - library front-end
+- **React Router** - navigasi antar halaman
+- **CSS** - styling dan layout
+- **HTML5 Semantics** - struktur halaman yang benar
+- **JavaScript ES6** - interaktivitas dan validasi form
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 3. Fitur
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Navigasi antar halaman menggunakan **React Router**
+- Formulir pemesanan meja dengan validasi input
+- Halaman konfirmasi sukses
+- Responsif dan mudah digunakan di berbagai perangkat
+- Tag aksesibilitas dan label form sesuai standar
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 4. Cara Menjalankan Proyek
 
-### `npm run eject`
+1. Clone repository, install dependencies, jalankan proyek, dan buka browser:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+   ```bash
+   git clone <URL_REPOSITORY_GITHUB>
+   cd little-lemon-capstone
+   npm install
+   npm start
+   # Buka browser dan akses:
+   http://localhost:3000
+   ```
